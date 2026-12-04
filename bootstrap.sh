@@ -95,6 +95,7 @@ function doIt() {
         "bootstrap.sh"
         "doctor.sh"
         "setup.sh"
+        "AGENTS.md"
         "CLAUDE.md"
         "README.md"
     )
