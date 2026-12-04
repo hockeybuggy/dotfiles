@@ -1,6 +1,6 @@
 ---
 name: rebasing-prs
-description: Rebases the current PR branch onto its base (usually `origin/main`), resolves conflicts with intent-aware decisions, and offers a safe force-push afterwards. Use when the user says "rebase", "rebase on main", "update branch with latest", "sync with main", "fix rebase conflicts", or when a PR is behind its base. Never rebase `main`/`master` itself; never plain `--force`-push.
+description: "Rebase the current PR branch onto its base, resolve conflicts, and safely force-push."
 ---
 
 # Rebasing PRs

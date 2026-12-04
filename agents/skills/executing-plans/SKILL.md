@@ -1,6 +1,6 @@
 ---
 name: executing-plans
-description: Carry out an implementation plan written with the writing-plans skill, from worktree to draft PR. Use when asked to "execute this plan", "work through the plan", or "implement the plan".
+description: "Carry out an implementation plan written with writing-plans, from worktree to draft PR."
 ---
 
 # Executing Plans

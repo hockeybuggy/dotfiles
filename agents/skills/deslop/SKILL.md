@@ -1,6 +1,6 @@
 ---
 name: deslop
-description: "Strip the slop out of work you just finished — narrating comments, single-use wrappers, defensive checks for impossible states, speculative options, redundant tests — without changing behaviour. Use when the user says 'deslop', 'clean this up', 'simplify what you wrote', 'this is overbuilt', or asks for a tidy-up pass after a feature or fix is done."
+description: "Remove unnecessary comments, wrappers, speculative options, and redundant checks from recent work without changing behaviour."
 ---
 
 # Deslop

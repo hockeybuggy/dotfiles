@@ -1,5 +1,6 @@
 ---
 name: 1password-cli
+disable-model-invocation: true
 description: "Use the `op` CLI to sign in, read secrets, and inject them into commands or files via `op run`, `op read`, and `op inject`. Use when the user needs a credential from 1Password, wants a command run with secrets injected as env vars, or needs to manage vaults/items from the terminal."
 ---
 

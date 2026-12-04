@@ -1,6 +1,6 @@
 ---
 name: receiving-code-review
-description: Guides how to process and respond to code review feedback — categorizing comments, making changes systematically, and responding to reviewers. Use when a pull request or code has received review comments, or when the user says "I got feedback on my PR", "reviewer left comments", "how do I respond to this review", or "addressing review feedback". Never dismiss feedback without engaging with it; never make changes without understanding why.
+description: "Process and implement PR code review feedback systematically without replying to review comments."
 ---
 
 # Receiving Code Review
@@ -34,36 +34,16 @@ For each must-fix and should-fix:
 3. Run tests — don't assume a "small change" is safe
 4. Commit changes (one logical commit per distinct concern, or squash at the end)
 
-## Step 4: Respond to Each Comment
+## Step 4: Don't Reply on GitHub — Summarize for the User
 
-On every comment, leave a response:
-- **Fixed:** "Done — changed X to Y"
-- **Agreed with discussion:** "Good point, I've updated this. The key thing I missed was..."
-- **Disagree (respectfully):** "I see the concern about X. My thinking was [reason]. Would [alternative] address it?"
-- **Question answered:** Answer it in the reply; if the code was unclear, fix the code too
+Do **not** reply to PR review comments on GitHub. When addressing feedback, make the code changes and push them — let the diff speak. The user writes any PR replies themselves.
 
-**Never:**
-- Resolve a comment without explaining what you did
-- Reply "fixed" without actually fixing it
-- Ignore a comment silently
-
-## Step 5: Re-Request Review
-
-Once all comments are addressed:
-
-```
-Addressed all feedback. Summary of changes:
-- [comment 1]: [what you did]
-- [comment 2]: [what you did]
-- [comment 3]: Left as-is because [reason] — let me know if you'd like to discuss
-
-Ready for another look.
-```
+In chat, give the user a short summary of what you changed and any comments you left as-is (with the reason), so they can decide how to reply.
 
 ## Checklist
 
 - [ ] All comments read before making changes
 - [ ] Every must-fix and should-fix addressed
 - [ ] Tests still passing after changes
-- [ ] Every comment responded to (even if just "acknowledged")
-- [ ] Review re-requested with summary
+- [ ] Changes pushed (without posting PR comment replies)
+- [ ] Summary of changes and open questions shared with the user

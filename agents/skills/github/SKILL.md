@@ -1,6 +1,6 @@
 ---
 name: github
-description: "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, PR review comments, and advanced queries."
+description: "Use `gh` for GitHub issues, PRs, CI runs, PR bodies, and code review comments."
 ---
 
 # GitHub Skill
@@ -29,7 +29,19 @@ View logs for failed steps only:
 gh run view <run-id> --repo owner/repo --log-failed
 ```
 
+## Pull request bodies
+
+- Either full URLs or GitHub shorthand (`#123`, bare SHAs) is fine; reusing a commit body that already has full URLs is fine — don't rewrite them.
+- Keep PR descriptions short and scannable: a 1–2 sentence summary, then short bullets. No walls of prose. Follow the repo's PR template/conventions in this style when present.
+- For single-commit PRs, build the PR from the commit message: the subject becomes the title (unless the repo requires another format) and the body is a condensed version of the commit body (keep the substance, drop the paragraphs).
+- If a change breaks consumers, say so plainly. Ask before choosing a major version or changeset bump, even when the repo's rules call for one.
+- Do not hard-wrap PR descriptions. Reflow each paragraph onto a single line and let Markdown wrap it (strip hard line breaks when condensing from a commit message).
+
 ## Commenting on a PR
+
+- **Draft review comments and show them to the user before posting anything.** Don't submit a review or leave a comment until the user has approved the wording.
+- When reviewing someone else's PR, keep each comment short — a sentence or two — with no preamble or praise padding. Consider framing suggestions and concerns as questions ("Could this be `null` here?") rather than directives, unless a question would sound coy or passive-aggressive (use a plain statement then).
+- When addressing feedback on the user's own PR, don't reply to review comments — make the code changes and push them; the user writes the replies themselves.
 
 **Default to inline comments anchored to a line of the diff.** A top-level
 comment (`gh pr comment`, or `gh pr review --comment -b ...`) is never marked

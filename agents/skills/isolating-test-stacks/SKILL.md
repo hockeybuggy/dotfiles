@@ -1,6 +1,6 @@
 ---
 name: isolating-test-stacks
-description: Spin up throwaway service/database stacks for tests, migrations, and ingest without touching the user's real dev stack or live data. Use when a task runs `docker compose`, database migrations, ingest jobs, or any destructive command that could hit a shared or live service. Triggers on "run the migrations", "ingest the data", "spin up the stack", "run the integration tests", or any plan step that starts containers or writes to a database.
+description: "Spin up throwaway service/database stacks for docker compose, migrations, ingest, or integration tests without touching live dev data."
 allowed-tools: Bash
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: shots
+disable-model-invocation: true
 description: "Capture before/after screenshots of a web UI change and embed them in a pull request description. Use when asked for before/after shots, UI screenshots for a PR, or visual evidence of a frontend change. Triggers on 'take before/after screenshots', 'add shots to the PR', 'show the visual diff'."
 ---
 

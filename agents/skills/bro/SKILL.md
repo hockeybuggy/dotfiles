@@ -1,6 +1,6 @@
 ---
 name: bro
-description: "Restate your previous message in plain language — no jargon, no ceremony, just one human explaining something to another. Use when the user says 'bro', 'in plain English', 'say that again simply', 'what does that mean', or otherwise signals the last answer was too dense or too technical."
+description: "Restate the previous message in plain, jargon-free language when the user says 'bro' or asks for a simpler explanation."
 ---
 
 # Bro
