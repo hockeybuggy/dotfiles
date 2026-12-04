@@ -1,6 +1,6 @@
 ---
 name: herdr
-description: "Create and drive herdr panes, tabs, and workspaces, and talk to or watch other agents running in them. Put user-requested work in the user's running herdr session; reserve a named agent session for agent-only background work."
+description: "Create and drive herdr panes, tabs, and workspaces, or inspect agents running in them."
 ---
 
 # Herdr Skill
