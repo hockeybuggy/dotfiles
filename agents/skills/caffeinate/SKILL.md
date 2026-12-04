@@ -1,5 +1,6 @@
 ---
 name: caffeinate
+disable-model-invocation: true
 description: "Keep the computer awake for a set duration or while a command runs, using `caffeinate` on macOS. Use when the user wants to prevent sleep during a long-running task, download, or presentation."
 ---
 

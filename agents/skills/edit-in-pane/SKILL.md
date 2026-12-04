@@ -1,5 +1,6 @@
 ---
 name: edit-in-pane
+disable-model-invocation: true
 description: "Hand a file to the user in nvim in a new herdr pane, wait until they quit, then read what they wrote and carry on. Use when the user wants to answer questions, review a plan, edit a draft, or write or tweak a commit message in their editor instead of in chat — e.g. \"put these in a file and open it in vim\", \"let me edit that\", \"let me write the commit message\", \"open it in a pane\". Requires running inside herdr."
 ---
 

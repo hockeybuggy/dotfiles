@@ -1,6 +1,6 @@
 ---
 name: using-git-worktrees
-description: Creates and manages isolated git worktrees for feature development. Use when starting a new feature, working on a plan, or any time development work should be isolated from the main branch. Triggers on "start working on", "new feature", "create a branch", "implement the plan", or after a design/spec has been approved. Always set up a worktree before implementation begins. Also use when cleaning up merged branches or worktrees.
+description: "Create and clean up isolated git worktrees before starting a new feature, branch, or implementation plan."
 ---
 
 # Using Git Worktrees

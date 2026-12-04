@@ -1,6 +1,6 @@
 ---
 name: writing-plans
-description: Write an implementation plan for another, usually less capable, model to carry out with the executing-plans skill. Use when the user asks for a plan ("write a plan", "plan out the implementation", "how do we build this"), or before starting large work.
+description: "Write a step-by-step implementation plan for executing-plans before starting large work."
 ---
 
 # Writing Plans

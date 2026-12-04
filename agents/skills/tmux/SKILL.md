@@ -1,6 +1,6 @@
 ---
 name: tmux
-description: "Create and drive tmux panes, windows, and sessions. Put user-requested work in the user's current tmux context; reserve the isolated agent server for agent-only background work."
+description: "Create and drive tmux panes, windows, and sessions."
 ---
 
 # Tmux Skill

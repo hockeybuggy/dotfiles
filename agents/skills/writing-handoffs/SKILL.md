@@ -1,5 +1,6 @@
 ---
 name: writing-handoffs
+disable-model-invocation: true
 description: Writes a self-contained handoff document that briefs another agent or person to execute a scoped task without the originating context. Triggers when the user asks to "write a handoff", "hand this off", "brief another agent", "create a delegation doc", or prep work for a sub-agent / worktree agent to pick up. Emits a markdown file following a fixed template.
 ---
 

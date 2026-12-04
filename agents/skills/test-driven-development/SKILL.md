@@ -1,6 +1,6 @@
 ---
 name: test-driven-development
-description: Enforces RED-GREEN-REFACTOR test-driven development. Use when implementing features, fixing bugs, or writing any code. Triggers on phrases like "implement this", "add a feature", "write code for", "fix this bug", "TDD", "write tests first". Never write implementation code before a failing test exists — always enforce this order regardless of how the request is phrased.
+description: "Enforce RED-GREEN-REFACTOR TDD: write a failing test before implementation code when adding features or fixing bugs."
 ---
 
 # Test-Driven Development

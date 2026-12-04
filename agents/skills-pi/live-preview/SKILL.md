@@ -1,5 +1,6 @@
 ---
 name: live-preview
+disable-model-invocation: true
 description: "Launch a project's local dev server and drive it in a visible (headed) playwright-cli browser so the user can watch and interact alongside the agent. Use when asked to preview the site/app locally, open the page in a real browser, give UI/design feedback, or interactively click through a running dev build."
 ---
 

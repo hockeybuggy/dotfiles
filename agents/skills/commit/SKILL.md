@@ -18,28 +18,34 @@ infer from history. If they specify a style, follow it.
 
 ## Subject
 
-- Imperative mood, no trailing period.
+- Imperative mood, capitalize the first word, no trailing period, no conventional commits prefixes.
+- Good verbs: Fix, Add, Change, Improve, Remove.
 - Keep it short. Match the repo's typical length; if unclear, aim for
-  ~50 characters and stop at 72.
-- Wrap file names, variables, commands, and code references in
-  backticks.
+  ~50 characters and never go past 72.
+- Wrap commands, file names, variables, and aliases in backticks (e.g. ``Fix the quoting of the `clip` command``).
 
 ## Body
 
 Include a body when the subject doesn't say it all — typically for
-non-trivial changes. The body should answer: what was the state
-before, how does this change address it, and are there side effects.
+non-trivial changes. Bodies should have at least two paragraphs: a
+problem paragraph describing the prior state, then one or more solution
+paragraphs explaining how this change addresses it (and any side
+effects). Complex changes often need multiple solution paragraphs.
 
-Skip the body for trivial changes where the subject is self-explanatory
-(typo fixes, renames, simple config tweaks).
+Skip the body for trivial changes where the subject says it all (typo
+fixes, renames, simple config tweaks).
 
 When you do write a body:
 
-- Wrap lines at ~72 characters.
-- Separate paragraphs with a blank line.
-- Use backticks around file names, variables, and code references.
-- Optionally add a final paragraph on alternatives considered, when
-  the chosen approach isn't obvious.
+- Keep it high-level and summary-focused, not an exhaustive changelog of
+  every edit — explain intent.
+- Wrap lines at ~72 characters and separate paragraphs with a blank line.
+- Bullet points are fine when they genuinely fit.
+- Use backticks around file names, variables, commands, and code references.
+- Optionally add a final paragraph on alternatives considered when the
+  chosen approach isn't obvious.
+- Reference GitHub PRs and issues by full URL (`https://github.com/...`);
+  most commit messages are read in a terminal where `#123` does not autolink.
 
 ## Other notes
 
