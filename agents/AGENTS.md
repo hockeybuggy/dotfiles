@@ -38,6 +38,8 @@ redundant or trivial assertions.
 Be concise. Don't over-explain or add ceremony. Focus on getting
 things done over getting things perfect.
 
+If `hc get "$HC_TERMINAL_ID"` shows a `session_id` label, Drover launched you: read the `drover` skill.
+
 ## Verification & Testing
 - Do NOT run the full test suite or docker test stack before committing unless explicitly asked. Run the targeted tests for files you changed, then commit/push. If you believe a broader run is needed, ask first.
 
