@@ -278,10 +278,15 @@ function doIt() {
         "agents/skills:both" \
         "agents/skills-claude:claude" \
         "agents/skills-pi:pi" \
-        "agents/skills-local:both"; do
+        "agents/skills-local:both" \
+        "agents/skills-personal:personal"; do
         skills_root=${skills_spec%:*}
         skills_agents=${skills_spec##*:}
         [ -d "$skills_root" ] || continue
+        if [ "$skills_agents" = personal ]; then
+            install_mode_has "$INSTALL_MODE" personal || continue
+            skills_agents=both
+        fi
         for skill_dir in "$PWD/$skills_root"/*/; do
             [ -d "$skill_dir" ] || continue
             skill_name=$(basename "$skill_dir")

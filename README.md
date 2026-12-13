@@ -56,6 +56,7 @@ Skills that only make sense for one agent go in a sibling directory instead:
 | `agents/skills-claude/` | Claude Code only |
 | `agents/skills-pi/` | Pi only |
 | `agents/skills-local/` | Claude, Pi, and agy (untracked) |
+| `agents/skills-personal/` | Claude, Pi, and agy, `--personal` installs only |
 
 Move a skill between them with `git mv`, then re-run `bootstrap.sh` — it prunes
 the symlink the skill left behind in the agent that no longer gets it.

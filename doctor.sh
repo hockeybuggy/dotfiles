@@ -308,10 +308,15 @@ if [ -d "$DOTFILES/agents/skills" ]; then
     for skills_spec in \
         "agents/skills:both" \
         "agents/skills-claude:claude" \
-        "agents/skills-pi:pi"; do
+        "agents/skills-pi:pi" \
+        "agents/skills-personal:personal"; do
         skills_root="$DOTFILES/${skills_spec%:*}"
         skills_agents=${skills_spec##*:}
         [ -d "$skills_root" ] || continue
+        if [ "$skills_agents" = personal ]; then
+            install_mode_has "$INSTALL_MODE" personal || continue
+            skills_agents=both
+        fi
         for skill_dir in "$skills_root"/*/; do
             [ -d "$skill_dir" ] || continue
             skill_name=$(basename "$skill_dir")
