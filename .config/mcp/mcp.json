@@ -3,6 +3,11 @@
     "chrome-devtools": {
       "command": "npx",
       "args": ["-y", "chrome-devtools-mcp@latest"]
+    },
+    "blender": {
+      "command": "uvx",
+      "args": ["blender-mcp"],
+      "description": "Live Blender session: inspect scenes, run bpy code, screenshots, renders, API/manual docs"
     }
   }
 }
