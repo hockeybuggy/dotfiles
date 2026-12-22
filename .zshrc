@@ -149,4 +149,6 @@ zle -N zle-line-finish
 
 # Machine-local config (work tooling, private paths). Untracked; sourced last
 # so it can override anything above. See .zshrc.local.example.
-[[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
+if [[ -f ~/.zshrc.local ]]; then
+  source ~/.zshrc.local
+fi
