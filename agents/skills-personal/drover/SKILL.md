@@ -29,6 +29,22 @@ The user and any parent agent read your last reply, not your scrollback. End eac
 
 Then stop. Drover marks a waiting agent as "your turn", which is how the user learns you're done. If you're stuck on a question, ask it plainly and stop. Don't guess at length.
 
+## Services
+
+Run dev servers and other long-running programs the user should see as a Drover service, not a background process. Services show under the project in the sidebar and outlive you:
+
+```sh
+hc run --bg --no-parent --name docs-site --cwd /path/to/repo \
+  --label project=<project> --label service=docs-site "PORT=5173 npm run dev"
+```
+
+- Use your own `project` label's value. Always pass `--no-parent`, or the service stops when you do.
+- Put environment variables in the command: Drover's Restart reruns only the command and directory.
+- Check `hc ls --label service=<name>` first, so you don't start a second copy.
+- To convert a terminal that is already running: `hc label <t> project=<project> service=<name>`. It leaves its session.
+- Give the user the service's name and URL in your summary.
+- Sandboxed sessions can't run services.
+
 ## Delegating
 
 - Sandboxed: use `drover-broker spawn` as the `drover-session` skill describes.
