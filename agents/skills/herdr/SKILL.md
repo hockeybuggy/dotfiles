@@ -254,8 +254,7 @@ that is already `idle` matches at once, so check `agent get` first.
 In Claude Code, run it with Bash `run_in_background`. The harness wakes you
 when it exits. Then read the screen, report to the user, and start the next
 wait if they want you to keep watching. For resilience, a long fallback wakeup
-(20–30 minutes) is enough, in case a wait hangs. To watch several agents and
-auto-answer safe prompts, use the `supervise-herdr-agents` skill.
+(20–30 minutes) is enough, in case a wait hangs.
 
 ### Sending a prompt later
 
