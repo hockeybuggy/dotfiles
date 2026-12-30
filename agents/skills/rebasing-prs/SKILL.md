@@ -71,7 +71,7 @@ For each conflicted file, decide which bucket it falls into:
 
 | File type | Strategy |
 |---|---|
-| **Lock files** (`package-lock.json`, `yarn.lock`, `pnpm-lock.yaml`, `Gemfile.lock`, `poetry.lock`, `uv.lock`, `Cargo.lock`) | Accept theirs (`git checkout --theirs <file>`), then regenerate from the resolved manifest (`npm install`, `pnpm install`, `bundle install`, `poetry lock`, `cargo build`, etc.). |
+| **Lock files** (`package-lock.json`, `yarn.lock`, `pnpm-lock.yaml`, `Gemfile.lock`, `poetry.lock`, `uv.lock`, `Cargo.lock`) | Take the base branch's copy (`git checkout --ours <file>`; a rebase swaps the sides, so `--theirs` is this branch), then regenerate from the resolved manifest (`npm install`, `pnpm install`, `bundle install`, `poetry lock`, `cargo build`, etc.). |
 | **DB migrations** (sequential numbering matters) | **Stop and ask the user.** Reordering migrations can break the database. |
 | **Generated files** (snapshots, build artifacts) | Regenerate after resolving the source. |
 | **Code** | Read both sides + the relevant upstream commit to understand intent. Preserve both changes when they're orthogonal. Pick one side only when they truly conflict on the same concern. |
