@@ -3,7 +3,7 @@ import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 const LOCAL_PROVIDERS = new Set(["lmstudio", "ollama", "llama.cpp"]);
 const SMALL_CONTEXT_THRESHOLD = 32768;
 
-const LOCAL_SKILLS = new Set(["commit", "deslop", "test-driven-development"]);
+const LOCAL_SKILLS = new Set(["commit", "test-driven-development"]);
 const SMALL_LOCAL_SKILLS = new Set(["commit"]);
 
 // Exact "provider/id" overrides take precedence over provider/window defaults.

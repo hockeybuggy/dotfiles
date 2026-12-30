@@ -199,6 +199,9 @@ playwright-cli list --json
 
 ## Open parameters
 ```bash
+# Show the browser window so the user can watch and click (headless by default)
+playwright-cli open http://localhost:5173 --headed
+
 # Use specific browser when creating session
 playwright-cli open --browser=chrome
 playwright-cli open --browser=firefox
