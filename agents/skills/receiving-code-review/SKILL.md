@@ -22,7 +22,7 @@ Read all comments before making any changes. You need the full picture to unders
 | **Must fix** | Correctness, security, data loss | Fix it, no debate |
 | **Should fix** | Maintainability, convention, clarity | Fix it unless you have a strong reason |
 | **Suggestion** | Style, preference, "consider..." | Discuss, then decide |
-| **Question** | Reviewer wants to understand | Answer it in the PR or in code comments |
+| **Question** | Reviewer wants to understand | Draft an answer in your summary to the user |
 | **Praise** | 👍, "nice" | Acknowledge, move on |
 
 ## Step 3: Work Through Fixes Systematically

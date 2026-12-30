@@ -18,7 +18,7 @@ REPEAT
 
 ## RED Phase
 
-Write ONE minimal test that captures the desired behavior. Show it to the user. The test must:
+Write ONE minimal test that captures the desired behavior. The test must:
 - Test a single behavior
 - Have a descriptive name (no "and" — if you need "and", split it)
 - Fail because the code doesn't exist yet, not because of a syntax error
@@ -36,11 +36,11 @@ def test_retries_failed_operation_three_times():
     assert len(attempts) == 3
 ```
 
-Show the expected failure output. Ask the user to run it and confirm it fails.
+Run it and check it fails for the expected reason. Don't stop to ask the user to confirm.
 
 ## GREEN Phase
 
-Write the **minimal** code that makes the test pass. No extras. No "while I'm here" improvements. If the test passes, confirm with the user before moving on.
+Write the **minimal** code that makes the test pass. No extras. No "while I'm here" improvements. Run the test, check it passes, and move on.
 
 ## REFACTOR Phase
 
@@ -57,13 +57,7 @@ pytest path/to/test_file.py               # REFACTOR, if the file is small
 
 If the project has a test wrapper (`./scripts/test.sh`, `make test`, `bin/rspec`), use it with the same path/test argument rather than running it bare.
 
-Run the **full suite** only when there's a reason to:
-- Right before opening a PR or handing the branch back
-- After a change with wide blast radius (migrations, shared interfaces, config)
-- When a scoped run fails in a way that suggests unrelated breakage
-- When the plan or the user explicitly asks for it
-
-Full runs are slow — often a Docker stack — and re-running one after every task burns time without finding anything a scoped run missed. Don't run it "just to be safe" between tasks. This applies just as much when running headless with nobody to confirm with.
+Run the **full suite** only when the user explicitly asks for it, not before a commit or PR. Full runs are slow, often a Docker stack. If you think a change needs one (migrations, shared interfaces, signs of unrelated breakage), ask first. If nobody is there to answer, skip it and say so in your summary.
 
 ## Rules
 
